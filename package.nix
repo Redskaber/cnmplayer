@@ -1,7 +1,7 @@
-# @path: ~/projects/nixproj/derivations/baidunetdisk/nix/package.nix
+# @path: ~/projects/nixproj/derivations/CNMPlayer/sources.nix
 # @anthor: redskaber
-# @datetime: 2026-02-16
-# @description: nix derivation build for baidunetdisk
+# @datetime: 2026-04-24
+# @description: nix derivation build for cnmplayer
 
 { pkgs ? import <nixpkgs> {} }:
 let

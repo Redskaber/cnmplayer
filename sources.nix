@@ -1,5 +1,6 @@
 # @path: ~/projects/nixproj/derivations/CNMPlayer/sources.nix
 # @anthor: redskaber
+# @datetime: 2026-04-24
 # @description: nix derivation build for CNMPlayer sources
 # https://github.com/professor-lee/CNMPlayer
 #

@@ -1,6 +1,6 @@
-# @path: ~/projects/nixproj/derivations/cheat-engine/flake.nix
+# @path: ~/projects/nixproj/derivations/CNMPlayer/flake.nix
 # @author: redskaber
-# @datetime: 2025-12-12
+# @datetime: 2026-04-24
 # @directory: https://nix.dev/manual/nix/2.33/command-ref/new-cli/nix3-flake.html
 
 {
